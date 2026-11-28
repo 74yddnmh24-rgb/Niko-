@@ -2076,6 +2076,8 @@ html[data-theme="light"][data-lt="12"]:is([data-lhero="3"],[data-lhero="4"]) .pl
 html[data-theme="light"][data-lt="12"]:is([data-lhero="3"],[data-lhero="4"]) .patm{display:none}
 html[data-theme="light"][data-lt="12"]:is([data-lhero="3"],[data-lhero="4"]) .ks{filter:invert(.55) sepia(.6) hue-rotate(-20deg) saturate(2.2)}
 html[data-theme="light"][data-lt="12"]:is([data-lhero="3"],[data-lhero="4"]) .hero .logo img{filter:drop-shadow(0 18px 26px rgba(23,45,90,.18))}
+
+#vbtn,.vp{display:none!important}
 </style>
 </head>
 <body>
@@ -2520,7 +2522,7 @@ const FAQ=[['Чи боляче лікувати зуби?','Больно ли л
  ['Чи ставите брекети дорослим?','Ставите ли брекеты взрослым?','Так, у будь-якому віці: керамічні, металеві брекети та прозорі елайнери.','Да, в любом возрасте: керамические, металлические брекеты и прозрачные элайнеры.'],
  ['Чи можна відбілити зуби з пломбами?','Можно ли отбелить зубы с пломбами?','Відбілюються лише природні тканини. Пломби й коронки колір не змінюють, тому передні пломби інколи варто замінити після відбілювання.','Отбеливаются только природные ткани. Пломбы и коронки цвет не меняют, поэтому передние пломбы иногда стоит заменить после отбеливания.'],
  ['Які гарантії ви надаєте?','Какие гарантии вы даёте?','Офіційна гарантія на пломби, коронки, вініри та імпланти, умови — у договорі. Для збереження гарантії — огляд раз на пів року.','Официальная гарантия на пломбы, коронки, виниры и импланты, условия — в договоре. Для сохранения гарантии — осмотр раз в полгода.']];
-const VAR=[['lhero','Світла тема — перший екран',['Сапфірова ніч','Сутінки з персиком','Перлинний світанок','Порцеляна']]];/*prev:[['lt','Світла тема — концепція',['М\'ятна порцеля*/
+const VAR=[];if(!VAR.length)document.addEventListener('DOMContentLoaded',()=>{const b=document.getElementById('vbtn');if(b)b.style.display='none'});/*prev:[['lt','Світла тема — концепція',['М\'ятна порцеля*/
 const V={msn:2,pmd:1,mfs:1,hs:2,mf:3,mn:8,mnf:5,hsc:8,call:3,ct:2,herd:1,fin:6,tfx:4,top:2,ptab:4,hdec:2,lhero:1,wmk:3,lt:12,lgl:8,tth:1,merc:1,cue:3,why:1,card:3,btn:3,bg:2,hd:2,sep:1,svc:3,team:3,price:1,rev:1,ico:3,hero:2};
 
 const fmt=v=>typeof v==='number'?v.toLocaleString('uk-UA').replace(/ /g,' '):(L==='ru'?v.replace('від','от'):v);
